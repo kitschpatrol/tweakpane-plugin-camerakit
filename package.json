@@ -1,6 +1,6 @@
 {
 	"name": "@kitschpatrol/tweakpane-plugin-camerakit",
-	"version": "0.3.1-fork.2",
+	"version": "0.3.1-fork.3",
 	"description": "Fork of @tweakpane/plugin-camerakit with build optimizations.",
 	"keywords": [
 		"tweakpane",

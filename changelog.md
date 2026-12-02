@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [0.3.1-fork.3] - 2026-12-02
+
+### Documentation
+
+- Update the README’s contribution guidance to document Chagent’s role in maintaining the changelog and simplify the wording on unsolicited pull requests.
+
+### Maintenance
+
+- Update the pinned pnpm version to 12.25.1 and add `.claude/skills` to the workspace’s skill directories.
+- Update the monthly dependency-maintenance workflow to use `github-action-skill-to-pr` 1.3.1.
+- Update Chagent from 0.5 to 0.8 for release-note drafting, with shorter CLI aliases, updated model defaults, and a drafting credit in generated changelog headers.
+- Update `@kitschpatrol/shared-config` to 8.15.0, migrate SCSS linting to Stylelint 18, and refresh Sass, Vite, and Vitest. Rely on shared defaults for changelog lint exclusions and Knip’s Chagent exemption.
+
 ## [0.3.1-fork.2] - 2026-11-11
 
 ### Added
@@ -266,3 +281,4 @@ No notable changes.
 [0.3.1-beta.3]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-beta.2...0.3.1-beta.3
 [0.3.1-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-beta.3...0.3.1-fork.1
 [0.3.1-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-fork.1...0.3.1-fork.2
+[0.3.1-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-fork.2...0.3.1-fork.3
