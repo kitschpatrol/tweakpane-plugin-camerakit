@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [0.3.1-fork.4] - 2027-01-01
+
+### Maintenance
+
+- Update the pinned pnpm version to 12.31.0 and migrate the ESLint 10 exception for `eslint-plugin-jsx-a11y` from `peerDependencyRules` to a `:peer` override.
+- Update Chagent to 0.11.0 and `@kitschpatrol/shared-config` to 8.16.0. Drop the redundant `ts/no-restricted-types` override and exempt `css` from direct re-export to preserve its TypeScript declaration.
+- Update `tsdown` and `@tsdown/css` to 0.23.13 and refresh Sass and Vite. The minified bundled and lite builds shrink by 280 and 32 bytes, respectively.
+- Refresh the GitHub Actions pins for CI, fork maintenance, releases, repository metadata, and monthly dependency updates.
+- Use `git merge-base --is-ancestor` to verify that the default branch contains the tagged commit before creating a GitHub release.
+- Extend the copyright notice for the fork’s modifications through 2027.
+
 ## [0.3.1-fork.3] - 2026-12-02
 
 ### Documentation
@@ -282,3 +293,4 @@ No notable changes.
 [0.3.1-fork.1]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-beta.3...0.3.1-fork.1
 [0.3.1-fork.2]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-fork.1...0.3.1-fork.2
 [0.3.1-fork.3]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-fork.2...0.3.1-fork.3
+[0.3.1-fork.4]: https://github.com/kitschpatrol/tweakpane-plugin-camerakit/compare/0.3.1-fork.3...0.3.1-fork.4
